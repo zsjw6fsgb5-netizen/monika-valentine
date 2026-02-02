@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      text-align: center;
+      background: #fff0f5;
+      padding: 40px;
+    }
+    h1 {
+      color: #d6336c;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      margin: 15px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    .yes {
+      background-color: #ff4d6d;
+      color: white;
+    }
+    .no {
+      background-color: #ddd;
+      color: #555;
+      position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Monika 💖</h1>
+  <h2>Do you want to be my Valentine?</h2>
+
+  <button class="yes" onclick="yesClicked()">Yes ❤️</button>
+  <button class="no" onclick="noClicked()">No 🙈</button>
+
+  <script>
+    function yesClicked() {
+      document.body.innerHTML = `
+        <h1>🥰</h1>
+        <h2>You just made me really happy.</h2>
+        <p>I can’t wait to see you ❤️</p>
+      `;
+    }
+
+    function noClicked() {
+      alert("Nice try 😄");
+    }
+  </script>
+
+</body>
+</html>
